@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>GANBEI Thai Music Meetup - 報名表單</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">GAN BEI</h1>
+            <h2 class="subtitle">THAI MUSIC MEETUP</h2>
+            <div class="decorative-elements">
+                <div class="flag thai-flag"></div>
+                <div class="flag taiwan-flag"></div>
+                <div class="wine-glass">🍷</div>
+                <div class="wine-glass">🍷</div>
+            </div>
+        </header>
+
+        <!-- 活動資訊區塊 -->
+        <section class="event-info">
+            <div class="event-details">
+                <div class="event-item">
+                    <h3>📅 活動日期</h3>
+                    <p>2025年9月17日 (二)</p>
+                </div>
+                <div class="event-item">
+                    <h3>📍 活動地點</h3>
+                    <p>Zepp New Taipei<br>新北市新莊區新北大道四段3號8樓</p>
+                </div>
+                <div class="event-item">
+                    <h3>⏰ 活動流程</h3>
+                    <div class="schedule">
+                        <div class="schedule-section">
+                            <h4>媒合會 MEETUP</h4>
+                            <p>14:00 - 15:00 泰國廠牌代表簡報</p>
+                            <p>15:00 - 17:30 一對一媒合 / 自由媒合時間</p>
+                        </div>
+                        <div class="schedule-section">
+                            <h4>晚宴 PARTY</h4>
+                            <p>17:30 - 18:30 入場／DJ演出—— STGZ</p>
+                            <p>18:30 - 19:00 主持人開場介紹</p>
+                            <p>19:00 - 19:30 H3F 樂團演出</p>
+                            <p>19:45 - 20:15 DJ 演出—— UNTRY MAEW</p>
+                            <p>20:30 - 21:00 結束</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="event-notes">
+                <h3>📝 注意事項</h3>
+                <ul>
+                    <li>媒合會溝通主要以英文進行，現場沒有另行提供口譯</li>
+                    <li>現場備有簡易輕食、點心</li>
+                    <li>現場不提供插座及電腦等設備</li>
+                    <li>可自備印刷文宣、簡報、演出影片等</li>
+                    <li>報名截止日期：2025/09/15 12:00 止</li>
+                </ul>
+            </div>
+        </section>
+
+        <main class="form-container">
+            <form id="registrationForm" class="registration-form">
+                <div class="form-section">
+                    <h3>基本資料 Basic Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="companyName">單位名稱 / Company Name *</label>
+                        <input type="text" id="companyName" name="companyName" required 
+                               placeholder="請輸入廠牌或演出者名稱 / Enter label or artist name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="jobTitle">職稱 / Job Title *</label>
+                        <input type="text" id="jobTitle" name="jobTitle" required 
+                               placeholder="請輸入您的職稱 / Enter your job title">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="participants">參加人數 / Number of Participants *</label>
+                        <input type="number" id="participants" name="participants" required 
+                               min="1" max="10" placeholder="1">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">聯絡電話 / Phone *</label>
+                        <input type="tel" id="phone" name="phone" required 
+                               placeholder="如：0900-000-000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">電子信箱 / Email *</label>
+                        <input type="email" id="email" name="email" required 
+                               placeholder="如：12345678@gmail.com">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>媒合會預約 One-on-One Meetup Booking</h3>
+                    <p class="section-description">每場約20分鐘，報名者可預約至多5組泰國單位進行媒合。若無預約者，將視現場情況安排候補名額。<br>
+                    <em>Each session is about 20 minutes. You can book up to 5 Thai companies for meetups.</em></p>
+                    
+                    <div class="form-group">
+                        <label>媒合志願排序 / Meetup Preference Ranking</label>
+                        <p class="field-description">至少填一格，編號不重複選取 / Fill at least one, no duplicate selections</p>
+                        
+                        <div class="ranking-group">
+                            <div class="ranking-item">
+                                <span class="rank-number">1.</span>
+                                <select name="ranking1" class="ranking-select">
+                                    <option value="">請選擇 / Please select</option>
+                                    <option value="company1">泰國廠牌 #1 (待更新)</option>
+                                    <option value="company2">泰國廠牌 #2 (待更新)</option>
+                                    <option value="company3">泰國廠牌 #3 (待更新)</option>
+                                    <option value="company4">泰國廠牌 #4 (待更新)</option>
+                                    <option value="company5">泰國廠牌 #5 (待更新)</option>
+                                    <option value="company6">泰國廠牌 #6 (待更新)</option>
+                                    <option value="company7">泰國廠牌 #7 (待更新)</option>
+                                    <option value="company8">泰國廠牌 #8 (待更新)</option>
+                                    <option value="company9">泰國廠牌 #9 (待更新)</option>
+                                    <option value="company10">泰國廠牌 #10 (待更新)</option>
+                                    <option value="company11">泰國廠牌 #11 (待更新)</option>
+                                </select>
+                            </div>
+                            <div class="ranking-item">
+                                <span class="rank-number">2.</span>
+                                <select name="ranking2" class="ranking-select">
+                                    <option value="">請選擇 / Please select</option>
+                                    <option value="company1">泰國廠牌 #1 (待更新)</option>
+                                    <option value="company2">泰國廠牌 #2 (待更新)</option>
+                                    <option value="company3">泰國廠牌 #3 (待更新)</option>
+                                    <option value="company4">泰國廠牌 #4 (待更新)</option>
+                                    <option value="company5">泰國廠牌 #5 (待更新)</option>
+                                    <option value="company6">泰國廠牌 #6 (待更新)</option>
+                                    <option value="company7">泰國廠牌 #7 (待更新)</option>
+                                    <option value="company8">泰國廠牌 #8 (待更新)</option>
+                                    <option value="company9">泰國廠牌 #9 (待更新)</option>
+                                    <option value="company10">泰國廠牌 #10 (待更新)</option>
+                                    <option value="company11">泰國廠牌 #11 (待更新)</option>
+                                </select>
+                            </div>
+                            <div class="ranking-item">
+                                <span class="rank-number">3.</span>
+                                <select name="ranking3" class="ranking-select">
+                                    <option value="">請選擇 / Please select</option>
+                                    <option value="company1">泰國廠牌 #1 (待更新)</option>
+                                    <option value="company2">泰國廠牌 #2 (待更新)</option>
+                                    <option value="company3">泰國廠牌 #3 (待更新)</option>
+                                    <option value="company4">泰國廠牌 #4 (待更新)</option>
+                                    <option value="company5">泰國廠牌 #5 (待更新)</option>
+                                    <option value="company6">泰國廠牌 #6 (待更新)</option>
+                                    <option value="company7">泰國廠牌 #7 (待更新)</option>
+                                    <option value="company8">泰國廠牌 #8 (待更新)</option>
+                                    <option value="company9">泰國廠牌 #9 (待更新)</option>
+                                    <option value="company10">泰國廠牌 #10 (待更新)</option>
+                                    <option value="company11">泰國廠牌 #11 (待更新)</option>
+                                </select>
+                            </div>
+                            <div class="ranking-item">
+                                <span class="rank-number">4.</span>
+                                <select name="ranking4" class="ranking-select">
+                                    <option value="">請選擇 / Please select</option>
+                                    <option value="company1">泰國廠牌 #1 (待更新)</option>
+                                    <option value="company2">泰國廠牌 #2 (待更新)</option>
+                                    <option value="company3">泰國廠牌 #3 (待更新)</option>
+                                    <option value="company4">泰國廠牌 #4 (待更新)</option>
+                                    <option value="company5">泰國廠牌 #5 (待更新)</option>
+                                    <option value="company6">泰國廠牌 #6 (待更新)</option>
+                                    <option value="company7">泰國廠牌 #7 (待更新)</option>
+                                    <option value="company8">泰國廠牌 #8 (待更新)</option>
+                                    <option value="company9">泰國廠牌 #9 (待更新)</option>
+                                    <option value="company10">泰國廠牌 #10 (待更新)</option>
+                                    <option value="company11">泰國廠牌 #11 (待更新)</option>
+                                </select>
+                            </div>
+                            <div class="ranking-item">
+                                <span class="rank-number">5.</span>
+                                <select name="ranking5" class="ranking-select">
+                                    <option value="">請選擇 / Please select</option>
+                                    <option value="company1">泰國廠牌 #1 (待更新)</option>
+                                    <option value="company2">泰國廠牌 #2 (待更新)</option>
+                                    <option value="company3">泰國廠牌 #3 (待更新)</option>
+                                    <option value="company4">泰國廠牌 #4 (待更新)</option>
+                                    <option value="company5">泰國廠牌 #5 (待更新)</option>
+                                    <option value="company6">泰國廠牌 #6 (待更新)</option>
+                                    <option value="company7">泰國廠牌 #7 (待更新)</option>
+                                    <option value="company8">泰國廠牌 #8 (待更新)</option>
+                                    <option value="company9">泰國廠牌 #9 (待更新)</option>
+                                    <option value="company10">泰國廠牌 #10 (待更新)</option>
+                                    <option value="company11">泰國廠牌 #11 (待更新)</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>備註 Notes</h3>
+                    <div class="form-group">
+                        <label for="notes">備註 / Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="4" 
+                                placeholder="請輸入任何其他需要說明的事項... / Please enter any additional information..."></textarea>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label agreement">
+                        <input type="checkbox" id="agreement" name="agreement" required>
+                        我同意參加此活動並遵守相關規定 / I agree to participate in this event and follow the guidelines *
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>提交報名 / Submit Registration</span>
+                    <div class="btn-decoration">🎵</div>
+                </button>
+            </form>
+        </main>
+
+        <footer class="footer">
+            <div class="decorative-footer">
+                <div class="cloud"></div>
+                <div class="star">⭐</div>
+                <div class="heart">❤️</div>
+                <div class="music-note">🎵</div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
